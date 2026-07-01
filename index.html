@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spirloz | Minecraft & Web Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <button class="scroll-to-top" id="scrollTopBtn" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">
+                <span class="logo-dot"></span>Spirloz
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#sobre-mi" class="nav-link">Sobre Mí</a>
+                <a href="#experiencia" class="nav-link">Experiencia</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#discord-section" class="nav-link">Discord</a>
+                <a href="#contacto" class="nav-link nav-btn-contact">Contacto</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section parallax-target">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge-welcome">👋 Hola, soy Spirloz</div>
+                <h1 class="hero-title">
+                    <span class="text-gradient">Minecraft</span> Developer<br>
+                    <span class="text-muted">& Plugin Creator</span>
+                </h1>
+                <p class="hero-description">
+                    Desarrollador especializado en la arquitectura de plugins de alto rendimiento para Minecraft y la creación de aplicaciones web modernas, intuitivas y veloces.
+                </p>
+                <div class="hero-actions">
+                    <a href="#proyectos" class="btn btn-primary">Ver proyectos <i class="fas fa-code-branch"></i></a>
+                    <a href="#contacto" class="btn btn-secondary">Contactarme <i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual reveal delay-200">
+                <div class="avatar-wrapper floating-card">
+                    <div class="glow-card-layer"></div>
+                    <img src="InicioCreeper.png" alt="Spirloz Minecraft Avatar" class="avatar-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Sobre Mí</h2>
+                <p class="section-subtitle">Conoce mi trayectoria, stack tecnológico y enfoque de desarrollo.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card profile-card reveal">
+                    <h3 class="card-title-profile">Spirloz</h3>
+                    <p class="profile-role">Minecraft Plugin Developer & Web Enthusiast</p>
+                    <p class="profile-text">
+                        Me apasiona optimizar entornos de juego y diseñar lógicas de plugins sólidas que transformen la experiencia de los usuarios. Trabajo bajo estándares limpios para asegurar la escalabilidad de cada proyecto.
+                    </p>
+                    <div class="profile-meta">
+                        <div class="meta-item"><strong>Años de Experiencia:</strong> <span>5+ Años</span></div>
+                        <div class="meta-item"><strong>Ubicación:</strong> <span>Colombia</span></div>
+                    </div>
+                </div>
+
+                <div class="about-card skills-card reveal delay-200">
+                    <h3 class="card-title-profile">Stack Tecnológico</h3>
+                    <div class="skills-grid">
+                        <div class="skill-tag"><i class="fab fa-java java-icon"></i> Java</div>
+                        <div class="skill-tag"><i class="fab fa-html5 html-icon"></i> HTML5</div>
+                        <div class="skill-tag"><i class="fab fa-css3-alt css-icon"></i> CSS3</div>
+                        <div class="skill-tag"><i class="fab fa-js javascript-icon"></i> JavaScript</div>
+                        <div class="skill-tag"><i class="fas fa-terminal"></i> PaperMC API</div>
+                        <div class="skill-tag"><i class="fas fa-database"></i> MySQL / SQLite</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid section-margin-top">
+                <div class="stat-card reveal floating-card">
+                    <div class="stat-icon"><i class="fas fa-cubes"></i></div>
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">Plugins Desarrollados</div>
+                </div>
+                <div class="stat-card reveal delay-100 floating-card">
+                    <div class="stat-icon"><i class="fas fa-server"></i></div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Servidores donde trabajé</div>
+                </div>
+                <div class="stat-card reveal delay-200 floating-card">
+                    <div class="stat-icon"><i class="fas fa-hourglass-half"></i></div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Años de experiencia</div>
+                </div>
+                <div class="stat-card reveal delay-300 floating-card">
+                    <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-number" data-target="2">0</div>
+                    <div class="stat-label">Proyectos Completados</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="experience-section section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Servidores donde trabajé</h2>
+                <p class="section-subtitle">Mi historial colaborando con redes de Minecraft de nivel profesional.</p>
+            </div>
+
+            <div class="servers-grid">
+                <div class="server-card reveal">
+                    <div class="server-header">
+                        <img src="BlockVerse.png" alt="Server Logo" class="server-logo">
+                        <div class="server-meta-text">
+                            <h3 class="server-name">BlockVerse</h3>
+                            <p class="server-role-tag">Staff</p>
+                        </div>
+                    </div>
+                    <div class="server-body">
+                        <div class="server-info-badge"><span>Modalidad:</span> Network Global</div>
+                        <div class="server-info-badge"><span>Periodo:</span> 27 Junio 2026 - Presente</div>
+                    </div>
+                </div>
+
+                <div class="server-card reveal delay-100">
+                    <div class="server-header">
+                        <img src="boomcraft.png" alt="Server Logo" class="server-logo">
+                        <div class="server-meta-text">
+                            <h3 class="server-name">BoomCraft</h3>
+                            <p class="server-role-tag">Manager</p>
+                        </div>
+                    </div>
+                    <div class="server-body">
+                        <div class="server-info-badge"><span>Modalidad:</span> Network Global</div>
+                        <div class="server-info-badge"><span>Periodo:</span> Ene 2026 - May 20</div>
+                    </div>
+                </div>
+
+                <div class="server-card reveal delay-200">
+                    <div class="server-header">
+                        <img src="NightCraft.png" alt="Server Logo" class="server-logo">
+                        <div class="server-meta-text">
+                            <h3 class="server-name">NightCraft</h3>
+                            <p class="server-role-tag">Configurador & Dev</p>
+                        </div>
+                    </div>
+                    <div class="server-body">
+                        <div class="server-info-badge"><span>Modalidad:</span> BoxPvp / Survival</div>
+                        <div class="server-info-badge"><span>Periodo:</span> agos 2025 - feb 2026</div>
+                    </div>
+                </div>
+
+                </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Proyectos Destacados</h2>
+                <p class="section-subtitle">Sistemas e infraestructuras de software listos para soportar cargas críticas.</p>
+            </div>
+
+            <div class="projects-list">
+                <div class="project-item reveal">
+                    <div class="project-image-side">
+                        <img src="SkyTrash.png" alt="SkyTrash Project">
+                        </div>
+                    <div class="project-info-side">
+                        <div class="project-status status-finished"><span class="status-dot"></span> Finalizado</div>
+                        <h3 class="project-name">SkyTrash</h3>
+                        <p class="project-desc">
+                            Plugin optimizado para PaperMC y Fork nativos. Permite una gestión inteligente del reciclaje de ítems del servidor con una interfaz gráfica GUI customizada y conectividad con bases de datos SQL para almacenar métricas globales en tiempo real.
+                        </p>
+                        <div class="project-techs">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">PaperMC API</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <a href="https://discord.gg/7XkRNUNAmt" target="_blank" class="btn btn-secondary btn-sm">Unete al discord <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-item reveal">
+                    <div class="project-image-side">
+                        <img src="SkyStudio.png" alt="SkyStudio Project">
+                    </div>
+                    <div class="project-info-side">
+                        <div class="project-status status-finished"><span class="status-dot"></span> Finalizado</div>
+                        <h3 class="project-name">SkyStudio Web</h3>
+                        <p class="project-desc">
+                            Plataforma web nativa pensada para la exposición de mapas y configuraciones exclusivas de Minecraft. Cuenta con un sistema ultra-rápido de carga en Grid e integración directa con Webhooks de Discord.
+                        </p>
+                        <div class="project-techs">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3 Premium</span>
+                            <span class="tech-badge">Vanilla JS</span>
+                        </div>
+                        <a href="https://discord.gg/7XkRNUNAmt" target="_blank" class="btn btn-secondary btn-sm">Unete al discord <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                
+                </div>
+
+            <div class="future-projects-wrapper section-margin-top">
+                <div class="section-sub-header reveal">
+                    <h3 class="future-title"><i class="fas fa-hourglass-start text-blue"></i> En el laboratorio (Próximos lanzamientos)</h3>
+                </div>
+                <div class="future-grid">
+                    <div class="future-card reveal">
+                        <div class="future-status"><span class="status-dot pulse"></span> En desarrollo</div>
+                        <h4 class="future-card-name">SkyHome</h4>
+                        <p class="future-card-desc">Sistema de teletransportación modular con cargas asíncronas de chunks.</p>
+                    </div>
+                    <div class="future-card reveal delay-100">
+                        <div class="future-status"><span class="status-dot pulse"></span> En desarrollo</div>
+                        <h4 class="future-card-name">SkyStaff</h4>
+                        <p class="future-card-desc">Comandos y modo staff.</p>
+                    </div>
+                    <div class="future-card reveal delay-200">
+                        <div class="future-status"><span class="status-dot pulse"></span> En desarrollo</div>
+                        <h4 class="future-card-name">SkyBed</h4>
+                        <p class="future-card-desc">Mejora las noches y el funcionamiento de dormir.</p>
+                    </div>
+                    <div class="future-card reveal delay-300">
+                        <div class="future-status"><span class="status-dot pulse"></span> En desarrollo</div>
+                        <h4 class="future-card-name">SkyMessages</h4>
+                        <p class="future-card-desc">Paquete de formateo estético de chat cross-server mediante packet injection.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="discord-section" class="discord-section section-padding">
+        <div class="container">
+            <div class="discord-banner reveal">
+                <div class="discord-glow-layer"></div>
+                <div class="discord-content">
+                    <div class="discord-icon-big"><i class="fab fa-discord"></i></div>
+                    <h2 class="discord-heading">¿Quieres ver mis desarrollos en vivo?</h2>
+                    <p class="discord-lead">Únete a mi servidor oficial de Discord. Accede a soporte directo, betas exclusivas de mis nuevos plugins y comparte con toda la comunidad de desarrolladores de Minecraft.</p>
+                    <a href="https://discord.gg/7XkRNUNAmt" target="_blank" class="btn btn-discord btn-lg">Unirse al Servidor <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Canales de Contacto</h2>
+                <p class="section-subtitle">¿Tienes un proyecto en mente? Copia mis credenciales oficiales con un solo clic.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card reveal" data-copy="Spirloz">
+                    <div class="contact-icon-wrapper discord-color"><i class="fab fa-discord"></i></div>
+                    <h3 class="contact-card-title">Discord</h3>
+                    <p class="contact-value" id="val-discord">Spirloz</p>
+                    <button class="btn-copy">Copiar <i class="far fa-copy"></i></button>
+                </div>
+
+                <div class="contact-card reveal delay-100" data-copy="ERROR">
+                    <div class="contact-icon-wrapper github-color"><i class="fab fa-github"></i></div>
+                    <h3 class="contact-card-title">GitHub</h3>
+                    <p class="contact-value" id="val-github">PRONTO</p>
+                    <button class="btn-copy">Copiar <i class="far fa-copy"></i></button>
+                </div>
+
+                <div class="contact-card reveal delay-200" data-copy="skystudiomc@gmail.com">
+                    <div class="contact-icon-wrapper email-color"><i class="fas fa-envelope"></i></div>
+                    <h3 class="contact-card-title">Correo Electrónico</h3>
+                    <p class="contact-value" id="val-email">skystudiomc@gmail.com</p>
+                    <button class="btn-copy">Copiar <i class="far fa-copy"></i></button>
+                </div>
+
+                <div class="contact-card reveal delay-300" data-copy="https://spirloz.com">
+                    <div class="contact-icon-wrapper portfolio-color"><i class="fas fa-globe"></i></div>
+                    <h3 class="contact-card-title">Web Portfolio</h3>
+                    <p class="contact-value" id="val-portfolio">www.spirloz.com</p>
+                    <button class="btn-copy">Copiar <i class="far fa-copy"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copyright">&copy; 2026 Spirloz. Todos los derechos reservados.</p>
+            <p class="footer-designer">Diseñado con ❤️ para la comunidad de Minecraft.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
